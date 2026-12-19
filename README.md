@@ -16,6 +16,14 @@ A Python-based personal finance management application built using FastAPI, Stre
 - Monthly expense prediction
 - Financial recommendations
 
+
+## Application Screenshots
+
+### Financial Overview
+
+![Financial Overview](screenshots/overview.png)
+
+
 ## Technologies Used
 
 - Python
